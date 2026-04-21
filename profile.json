@@ -1,0 +1,7 @@
+{
+    "user": "WORKSAFE_STREAMING_SVC",
+    "account": "SFSEAPAC-AU_DEMO50",
+    "url": "https://sfseapac-au_demo50.snowflakecomputing.com:443",
+    "private_key_file": "/path/to/worksafe_streamer_rsa_key.p8",
+    "role": "WORKSAFE_STREAMING_ROLE"
+}
